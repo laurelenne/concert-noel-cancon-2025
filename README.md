@@ -2,6 +2,12 @@
 
 Site web du concert de Noël participatif organisé à **Cancon** (47), le **dimanche 14 décembre 2025 à 14h30**.
 
+👉 [Voir la version en ligne](https://laurelenne.github.io/concert-noel-cancon-2025)
+
+`HTML5` • `CSS3` • `Bootstrap` • `GitHub Pages`
+
+HTML5 • CSS3/SCSS • JavaScript • JSON Data-driven • GitHub Pages
+
 ## Présentation
 
 Ce site sert de **programme interactif** distribué aux participants du concert. Chaque chanson du programme dispose de sa propre page avec les paroles, permettant au public de chanter en suivant les textes sur téléphone ou tablette.
