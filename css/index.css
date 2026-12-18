@@ -1,7 +1,7 @@
 body {
   background-color: #faf7f2;
   font-family: "Arial", sans-serif; /* police sobre pour les listes du programme */
-  background-image: url("images/background.png");
+  background-image: url("images\background.png");
   background-size: contain;
   background-repeat: repeat;
 }
